@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+
+    My Profile
+
+</h2>
+
+<h3 class="user-name">
+
+    Welcome {{ user.user_id }}
+
+</h3>
+
+<div class="profile-container">
+
+    <table class="profile-table">
+
+        <tr>
+
+            <th>User ID</th>
+
+            <td>{{ user.user_id }}</td>
+
+        </tr>
+
+        <tr>
+
+            <th>Current Balance</th>
+
+            <td>₹ {{ user.balance }}</td>
+
+        </tr>
+
+        <tr>
+
+            <th>Account Status</th>
+
+            <td>Active</td>
+
+        </tr>
+
+    </table>
+
+</div>
+
+<div class="button-group">
+
+    <a href="/dashboard" class="dashboard-btn">
+
+        🏠 Dashboard
+
+    </a>
+
+</div>
+
+{% endblock %}

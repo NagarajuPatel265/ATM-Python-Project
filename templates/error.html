@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="error-container">
+
+    <h1 class="error-code">
+
+        ⚠
+
+    </h1>
+
+    <h2 class="page-title">
+
+        {{ message }}
+
+    </h2>
+
+    <p class="error-text">
+
+        Sorry! The page you are looking for is unavailable.
+
+    </p>
+
+    <a href="/" class="dashboard-btn">
+
+        🏠 Go To Login
+
+    </a>
+
+</div>
+
+{% endblock %}

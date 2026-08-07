@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+
+    Balance Enquiry
+
+</h2>
+
+<h3 class="user-name">
+
+    Welcome {{ user }}
+
+</h3>
+
+<div class="balance-section">
+
+    <h3>
+
+        Your Current Balance
+
+    </h3>
+
+    <h1 class="balance-amount">
+
+        ₹ {{ balance }}
+
+    </h1>
+
+</div>
+
+<div class="button-group">
+
+    <a href="/dashboard">
+
+        <button>
+
+            🏠 Dashboard
+
+        </button>
+
+    </a>
+
+</div>
+
+{% endblock %}

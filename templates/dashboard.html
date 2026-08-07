@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+
+    ATM MANAGEMENT SYSTEM
+
+</h2>
+
+<h3 class="user-name">
+
+    Welcome {{ user }}
+
+</h3>
+
+<div class="dashboard">
+
+    <a href="/balance">
+
+        <button>
+
+            💰 Balance
+
+        </button>
+
+    </a>
+
+    <a href="/deposit">
+
+        <button>
+
+            💵 Deposit
+
+        </button>
+
+    </a>
+
+    <a href="/withdraw">
+
+        <button>
+
+            💸 Withdraw
+
+        </button>
+
+    </a>
+
+    <a href="/transfer">
+
+        <button>
+
+            🔄 Transfer
+
+        </button>
+
+    </a>
+
+    <a href="/history">
+
+        <button>
+
+            📄 Mini Statement
+
+        </button>
+
+    </a>
+
+    <a href="/profile">
+
+        <button>
+
+            👤 My Profile
+
+        </button>
+
+    </a>
+
+    <a href="/pin-change">
+
+        <button>
+
+            🔐 Change PIN
+
+        </button>
+
+    </a>
+
+    <a href="/logout">
+
+        <button class="logout-btn">
+
+            🚪 Logout
+
+        </button>
+
+    </a>
+
+</div>
+
+{% endblock %}

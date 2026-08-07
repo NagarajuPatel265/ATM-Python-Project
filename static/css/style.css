@@ -1,0 +1,1104 @@
+/*==========================================================
+                    GOOGLE FONT
+==========================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/*==========================================================
+                    RESET
+==========================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/*==========================================================
+                    BODY
+==========================================================*/
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#0F4C81,#4A90E2);
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+    overflow:hidden;
+
+}
+
+
+/*==========================================================
+                    LINKS
+==========================================================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+/*==========================================================
+                    HEADER
+==========================================================*/
+
+header{
+
+    width:100%;
+
+    background:#003366;
+
+    color:white;
+
+    padding:12px;
+
+    text-align:center;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.20);
+
+}
+
+header h1{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+
+/*==========================================================
+                    MAIN CONTAINER
+==========================================================*/
+
+.container{
+
+    width:92%;
+
+    max-width:1150px;
+
+    height:calc(100vh - 145px);
+
+    margin:15px auto;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+     overflow: auto;
+    box-shadow:0 12px 35px rgba(0,0,0,.18);
+
+}
+
+
+/*==========================================================
+                    FOOTER
+==========================================================*/
+
+footer{
+
+    background:#003366;
+
+    color:white;
+
+    text-align:center;
+
+    padding:8px;
+
+    font-size:14px;
+
+}
+
+
+/*==========================================================
+                    PAGE TITLE
+==========================================================*/
+
+.page-title{
+
+    text-align:center;
+
+    font-size:30px;
+
+    color:#003366;
+
+    margin-bottom:5px;
+
+    font-weight:700;
+
+}
+
+
+/*==========================================================
+                    USER NAME
+==========================================================*/
+
+.user-name{
+
+    text-align:center;
+
+    color:#555;
+
+    font-size:18px;
+
+    margin-bottom:18px;
+
+    font-weight:500;
+
+}
+
+
+/*==========================================================
+                    LOGIN PAGE
+==========================================================*/
+
+.login-page{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+
+/*==========================================================
+                    LOGIN CARD
+==========================================================*/
+
+.login-container{
+
+    width:430px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px 35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.20);
+
+}
+
+/*==========================================================
+                    LOGIN HEADINGS
+==========================================================*/
+
+.login-container h1{
+
+    text-align:center;
+
+    color:#003366;
+
+    margin-bottom:5px;
+
+    font-size:30px;
+
+}
+
+
+.login-container h2{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:18px;
+
+    font-size:20px;
+
+}
+
+
+/*==========================================================
+                    LOGIN FORM
+==========================================================*/
+
+.login-container form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+/*==========================================================
+                    LABELS
+==========================================================*/
+
+.login-container label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#003366;
+
+}
+
+
+/*==========================================================
+                    INPUTS
+==========================================================*/
+
+.login-container input{
+
+    padding:12px;
+
+    margin-bottom:16px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+.login-container input:focus{
+
+    outline:none;
+
+    border-color:#0056B3;
+
+    box-shadow:0 0 8px rgba(0,86,179,.25);
+
+}
+
+
+/*==========================================================
+                    LOGIN BUTTON
+==========================================================*/
+
+.login-container button{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#0056B3;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.login-container button:hover{
+
+    background:#003366;
+
+}
+
+
+/*==========================================================
+                    LOGIN FOOTER
+==========================================================*/
+
+.login-footer{
+
+    margin-top:12px;
+
+    text-align:center;
+
+}
+
+
+.login-footer p{
+
+    margin-bottom:8px;
+
+    color:#666;
+
+}
+
+
+/*==========================================================
+                    REGISTER BUTTON
+==========================================================*/
+
+.register-btn{
+
+    display:inline-block;
+
+    font-size:15px;
+    
+    padding:10px 18px;
+
+    background:#28A745;
+
+    color:white;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+
+.register-btn:hover{
+
+    background:#1E7E34;
+
+}
+
+
+/*==========================================================
+                    FLASH MESSAGE
+==========================================================*/
+
+.alert{
+
+    margin:12px 0;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    background:#D1ECF1;
+
+    color:#0C5460;
+
+    text-align:center;
+
+}
+
+/*==========================================================
+                    DASHBOARD
+==========================================================*/
+
+.dashboard{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-top:15px;
+
+}
+
+
+/*==========================================================
+                DASHBOARD LINKS
+==========================================================*/
+
+.dashboard a{
+
+    width:100%;
+
+}
+
+
+/*==========================================================
+                DASHBOARD BUTTONS
+==========================================================*/
+
+.dashboard button{
+
+    width:100%;
+
+    height:57px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#0056B3;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+.dashboard button:hover{
+
+    background:#003366;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+}
+
+
+/*==========================================================
+                    LOGOUT BUTTON
+==========================================================*/
+
+.logout-btn{
+
+    background:#DC3545 !important;
+
+}
+
+
+.logout-btn:hover{
+
+    background:#A71D2A !important;
+
+}
+
+
+/*==========================================================
+                COMMON BUTTON GROUP
+==========================================================*/
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-top:15px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/*==========================================================
+                COMMON BUTTON
+==========================================================*/
+
+.button-group button{
+
+    min-width:180px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0056B3;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.button-group button:hover{
+
+    background:#003366;
+
+}
+
+
+/*==========================================================
+                DASHBOARD LINK BUTTON
+==========================================================*/
+
+.dashboard-btn{
+
+    display:inline-block;
+
+    min-width:180px;
+
+    text-align:center;
+
+    padding:14px;
+
+    background:#0056B3;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+.dashboard-btn:hover{
+
+    background:#003366;
+
+}
+
+
+/*==========================================================
+                BALANCE SECTION
+==========================================================*/
+
+.balance-section{
+
+    text-align:center;
+
+    margin:35px 0;
+
+}
+
+
+.balance-section h3{
+
+    color:#003366;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+
+/*==========================================================
+                BALANCE AMOUNT
+==========================================================*/
+
+.balance-amount{
+
+    color:#28A745;
+
+    font-size:42px;
+
+    font-weight:700;
+
+}
+
+
+/*==========================================================
+                ATM FORM
+==========================================================*/
+
+.atm-form{
+
+    width:100%;
+
+    max-width:500px;
+
+    margin:0 auto;
+
+}
+
+
+/*==========================================================
+                FORM LABEL
+==========================================================*/
+
+.atm-form label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#003366;
+
+    font-weight:600;
+
+}
+
+
+/*==========================================================
+                FORM INPUT
+==========================================================*/
+
+.atm-form input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:14px;
+
+    border:1px solid #CCCCCC;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+.atm-form input:focus{
+
+    outline:none;
+
+    border-color:#0056B3;
+
+    box-shadow:0 0 8px rgba(0,86,179,.25);
+
+}
+
+
+/*==========================================================
+                FORM BUTTON
+==========================================================*/
+
+.atm-form button{
+
+    min-width:180px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0056B3;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.atm-form button:hover{
+
+    background:#003366;
+
+}
+
+/*==========================================================
+                    MINI STATEMENT TABLE
+==========================================================*/
+
+.statement-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:25px;
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.statement-table thead{
+
+    background:#003366;
+
+    color:white;
+
+}
+
+.statement-table th{
+
+    padding:16px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.statement-table td{
+
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:1px solid #e6e6e6;
+
+}
+
+.statement-table tbody tr:nth-child(even){
+
+    background:#f8f9fa;
+
+}
+
+.statement-table tbody tr:hover{
+
+    background:#dfefff;
+
+}
+
+
+/*==========================================================
+                    PROFILE
+==========================================================*/
+
+.profile-container{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.profile-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.profile-table th{
+
+    width:35%;
+
+    background:#003366;
+
+    color:white;
+
+    padding:16px;
+
+    text-align:left;
+
+}
+
+.profile-table td{
+
+    padding:16px;
+
+    border-bottom:1px solid #e6e6e6;
+
+    background:white;
+
+}
+
+
+/*==========================================================
+                    ERROR PAGE
+==========================================================*/
+
+.error-container{
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.error-code{
+
+    font-size:90px;
+
+    color:#dc3545;
+
+    margin-bottom:20px;
+
+}
+
+.error-text{
+
+    font-size:20px;
+
+    color:#666;
+
+    margin:20px 0 35px;
+
+}
+
+
+/*==========================================================
+                    INPUT PLACEHOLDER
+==========================================================*/
+
+input::placeholder{
+
+    color:#999;
+
+}
+
+
+/*==========================================================
+                    INPUT HOVER
+==========================================================*/
+
+input:hover{
+
+    border-color:#0056B3;
+
+}
+
+
+/*==========================================================
+                    BUTTON ANIMATION
+==========================================================*/
+
+button{
+
+    transition:all .3s ease;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+button:active{
+
+    transform:scale(.97);
+
+}
+
+
+/*==========================================================
+                    DASHBOARD ANIMATION
+==========================================================*/
+
+.dashboard button{
+
+    animation:fadeIn .5s ease;
+
+}
+
+
+/*==========================================================
+                    PAGE FADE
+==========================================================*/
+
+.container{
+
+    animation:fadeIn .4s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*==========================================================
+                    SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0056B3;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eeeeee;
+
+}
+
+
+/*==========================================================
+                    RESPONSIVE
+==========================================================*/
+
+@media(max-width:992px){
+
+.container{
+
+    width:95%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+header h1{
+
+    font-size:26px;
+
+}
+
+.page-title{
+
+    font-size:28px;
+
+}
+
+.user-name{
+
+    font-size:20px;
+
+}
+
+.dashboard{
+
+    grid-template-columns:1fr;
+
+}
+
+.dashboard button{
+
+    height:60px;
+
+}
+
+.button-group{
+
+    flex-direction:column;
+
+}
+
+.button-group button{
+
+    width:100%;
+
+}
+
+.dashboard-btn{
+
+    width:100%;
+
+}
+
+.login-container{
+
+    width:95%;
+
+}
+
+.statement-table{
+
+    display:block;
+
+    overflow-x:auto;
+
+}
+
+.profile-table{
+
+    display:block;
+
+    overflow-x:auto;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.page-title{
+
+    font-size:24px;
+
+}
+
+.user-name{
+
+    font-size:18px;
+
+}
+
+.balance-amount{
+
+    font-size:36px;
+
+}
+
+header h1{
+
+    font-size:22px;
+
+}
+
+.login-container{
+
+    padding:25px;
+
+}
+
+}
+
+
+/*==========================================================
+                    END OF STYLE.CSS
+==========================================================*/
